@@ -77,6 +77,11 @@ input.f{width:100%;font:inherit;padding:13px;border-radius:var(--r);border:var(-
 .tkt .td{border-top:2px dashed var(--ink);padding:10px 16px;font-size:15px}
 .fc{background:var(--card);border:var(--bw) solid var(--line);border-radius:var(--r);padding:14px 16px;margin-top:12px}.fc .sum{background:none;padding:0;margin:8px 0 10px}.fc .m{color:var(--muted);font-size:14px}
 .ordp{padding:26px 0}.ordp h1{font:800 clamp(32px,9vw,46px)/1 var(--font-display)}.empty{color:var(--muted);padding:22px 0}
+@media (max-width:440px){
+  .it{grid-template-columns:52px minmax(0,1fr) 102px;gap:8px;padding:8px}
+  .it h3,.hero2 h1{overflow-wrap:anywhere}
+  .hero2>div{min-width:0}
+}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
