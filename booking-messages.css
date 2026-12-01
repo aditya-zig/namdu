@@ -1,0 +1,8 @@
+.booking-messages {margin:1.25rem 0;text-align:left;line-height:1.45}
+.booking-messages h2 {font-size:1.25rem;margin:0 0 .25rem}
+.booking-messages>p {margin:0 0 .65rem}
+.booking-messages details {border-block-start:1px solid currentColor;padding-inline:.125rem}
+.booking-messages summary {cursor:pointer;padding-block:.7rem;font-weight:700;min-height:44px}
+.booking-messages details>p,.booking-messages ul {margin:0 0 .6rem}
+.booking-messages ul {list-style:disc;padding-inline-start:1.4rem}
+.booking-messages summary:focus-visible {outline:2px solid currentColor;outline-offset:-2px}
